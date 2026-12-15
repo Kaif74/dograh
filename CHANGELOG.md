@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.56.0 (2026-12-15)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Other Changes
+* fix(api): retry campaign calls dropped on voicemail by @a6kme in https://github.com/dograh-hq/dograh/pull/1145
+* feat: paginate and sort campaigns and voice agents by @a6kme in https://github.com/dograh-hq/dograh/pull/1144
+* ci: tag dograh-ee on release so its Enterprise release publishes by @a6kme in https://github.com/dograh-hq/dograh/pull/1146
+* fix(api): match campaign CSV headers case-insensitively without duplicating values by @a6kme in https://github.com/dograh-hq/dograh/pull/1148
+* chore: update Slack community invite link by @chewwbaka in https://github.com/dograh-hq/dograh/pull/1149
+
+
+**Full Changelog**: https://github.com/dograh-hq/dograh/compare/dograh-v1.55.0...dograh-v1.56.0
+
 ## 1.55.0 (2026-12-15)
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
